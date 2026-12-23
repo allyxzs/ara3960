@@ -1,0 +1,10 @@
+name: ara3960
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Side Income Planner — financial planner for side income with adjustable goals, deadlines and priorities (ARA 3960, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3960:
+    main: src/main.cr
